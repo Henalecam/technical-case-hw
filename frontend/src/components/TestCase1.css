@@ -1,0 +1,457 @@
+.caso-teste-1 {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.caso-header {
+  background: #34495e;
+  color: white;
+  padding: 1.5rem;
+  border-bottom: 3px solid #2c3e50;
+}
+
+.caso-header h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.caso-header p {
+  color: #bdc3c7;
+  font-size: 0.95rem;
+}
+
+.caso-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.config-panel {
+  background: #f8f9fa;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.config-panel h3 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.config-panel h4 {
+  margin: 1rem 0 0.5rem 0;
+  color: #495057;
+  font-size: 1rem;
+}
+
+.preset-buttons {
+  margin-bottom: 1.5rem;
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.preset-btn {
+  padding: 0.75rem;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  font-weight: 600;
+  color: #495057;
+}
+
+.preset-btn:hover:not(:disabled) {
+  border-color: #3498db;
+  background: #f8f9fa;
+}
+
+.preset-btn.active {
+  border-color: #3498db;
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.preset-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.preset-desc {
+  display: block;
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin-top: 0.25rem;
+}
+
+.custom-config {
+  border-top: 1px solid #dee2e6;
+  padding-top: 1rem;
+}
+
+.config-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.config-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.config-item label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.config-item input {
+  padding: 0.5rem;
+  border: 2px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease;
+}
+
+.config-item input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.config-item input:disabled {
+  background: #f8f9fa;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3);
+}
+
+.btn-warning {
+  background: #f39c12;
+  color: white;
+}
+
+.btn-warning:hover:not(:disabled) {
+  background: #e67e22;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(243, 156, 18, 0.3);
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(231, 76, 60, 0.3);
+}
+
+.etapa-atual {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  color: #856404;
+}
+
+.preset-info {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+}
+
+.logs-container h3,
+.metrics-container h3 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.logs {
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 1rem;
+  max-height: 500px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.log-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem;
+  margin-bottom: 0.25rem;
+  border-radius: 4px;
+}
+
+.log-item .timestamp {
+  color: #7f8c8d;
+  flex-shrink: 0;
+}
+
+.log-item.info {
+  color: #3498db;
+}
+
+.log-item.success {
+  color: #2ecc71;
+}
+
+.log-item.warning {
+  color: #f39c12;
+}
+
+.log-item.error {
+  color: #e74c3c;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.metric-card {
+  background: #f8f9fa;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.metric-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.metric-card.highlight-vip {
+  background: #fff9e6;
+  border-color: #ffd700;
+}
+
+.metric-card.highlight-normal {
+  background: #e8f4f8;
+  border-color: #3498db;
+}
+
+.metric-label {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.metric-value {
+  color: #2c3e50;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.no-metrics {
+  text-align: center;
+  padding: 3rem;
+  color: #7f8c8d;
+}
+
+.no-metrics p {
+  margin-bottom: 0.5rem;
+}
+
+.progresso-container {
+  background: #fff;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.progresso-container h3 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.progress-bar-wrapper {
+  margin-bottom: 1.5rem;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.progress-percent {
+  color: #3498db;
+  font-size: 1.2rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3498db, #2ecc71);
+  border-radius: 15px;
+  transition: width 0.5s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 10px;
+  color: white;
+  font-weight: bold;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+.progress-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.progress-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.progress-item.vip {
+  background: #fff9e6;
+  border: 2px solid #ffd700;
+}
+
+.progress-item.normal {
+  background: #e8f4f8;
+  border: 2px solid #3498db;
+}
+
+.progress-icon {
+  font-size: 2rem;
+}
+
+.progress-info {
+  flex: 1;
+}
+
+.progress-title {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.progress-stats {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar.mini {
+  height: 10px;
+  border-radius: 5px;
+}
+
+.progress-fill.vip {
+  background: linear-gradient(90deg, #ffd700, #ffed4e);
+}
+
+.progress-fill.normal {
+  background: linear-gradient(90deg, #3498db, #5dade2);
+}
+
+.queue-stats {
+  display: flex;
+  justify-content: space-around;
+  background: #f1f1f1;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.queue-stat {
+  text-align: center;
+}
+
+.queue-label {
+  display: block;
+  color: #7f8c8d;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.queue-value {
+  display: block;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+@media (max-width: 1200px) {
+  .caso-content {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-details {
+    grid-template-columns: 1fr;
+  }
+}
+
